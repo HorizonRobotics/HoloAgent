@@ -13,8 +13,6 @@ setup(
     ],
     install_requires=['setuptools'],
     zip_safe=True,
-    maintainer='yu.zhao',
-    maintainer_email='yu.zhao@horizon.auto',
     description='Converts relative movement commands to absolute PoseStamped goals via tf2',
     license='Apache License 2.0',
     entry_points={

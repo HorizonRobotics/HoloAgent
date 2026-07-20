@@ -16,8 +16,6 @@ setup(
     install_requires=['setuptools', 'fastapi',
                       'uvicorn', 'pyyaml', 'requests'],
     zip_safe=True,
-    maintainer='yu.zhao',
-    maintainer_email='yu.zhao@horizon.auto',
     description='General-purpose HTTP ↔ ROS bridge replacing api_bridge + fastapi_robot',
     license='Apache License 2.0',
     entry_points={

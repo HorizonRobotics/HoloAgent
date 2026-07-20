@@ -352,7 +352,7 @@ If you need to explicitly specify the signals root directory:
 ros2 run nav_executor nav_executor_node --ros-args \
   -p robot_name:=g1 \
   -p map_name:=office \
-  -p signals_base_dir:=/workspace/D-Robotics/agentic_robot_system/robots
+  -p signals_base_dir:=${PATH_TO_HOLOAGENT_REPO}/robots
 ```
 
 #### Stop `nav_executor_node`

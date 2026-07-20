@@ -29,8 +29,6 @@ setup(
     ],
     install_requires=['setuptools'],
     zip_safe=True,
-    maintainer='yu.zhao',
-    maintainer_email='yu.zhao@horizon.auto',
     description='Semantic goal publisher: queries HMSG scene graph and publishes Nav2 waypoints',
     license='Apache-2.0',
     tests_require=['pytest'],

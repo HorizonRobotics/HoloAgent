@@ -25,7 +25,7 @@ from openai import AzureOpenAI, OpenAI
 
 
 DEFAULT_OUTPUT_ROOT = Path(
-    "/workspace/D-Robotics/agentic_robot_system/agentic_robot/agentOS/long_horizon_instruction_test/output"
+    "${PATH_TO_HOLOAGENT_REPO}/agentic_robot/agentOS/long_horizon_instruction_test/output"
 )
 
 SINGLE_ROBOT_TEST_CASES = [

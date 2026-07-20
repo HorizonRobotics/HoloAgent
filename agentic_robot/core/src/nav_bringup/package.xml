@@ -6,7 +6,6 @@
   <description>
     ROS 2 Nav2 bringup with multi-robot parameter sets (g1, burger, waffle)
   </description>
-  <maintainer email="yu.zhao@horizon.auto">yu.zhao</maintainer>
   <license>Apache 2.0</license>
   <url type="website">http://turtlebot3.robotis.com</url>
   <url type="repository">https://github.com/ROBOTIS-GIT/turtlebot3</url>

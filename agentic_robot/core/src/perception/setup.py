@@ -39,8 +39,6 @@ setup(
     ),
     install_requires=['setuptools', 'pyyaml'],
     zip_safe=True,
-    maintainer='yu.zhao',
-    maintainer_email='yu.zhao@horizon.auto',
     description='ROS 2 Python node for open-vocabulary 3D detection using YOLO-E, ZED camera and Redis bridge',
     license='Apache License 2.0',
     entry_points={

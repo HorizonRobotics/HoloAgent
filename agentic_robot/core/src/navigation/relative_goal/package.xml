@@ -5,7 +5,6 @@
   <version>0.1.0</version>
   <description>ROS 2 Python node for relative navigation - converts relative position to absolute goal pose</description>
   
-  <maintainer email="yu.zhao@horizon.auto">yu.zhao</maintainer>
   <license>Apache License 2.0</license>
   
   <buildtool_depend>ament_python</buildtool_depend>

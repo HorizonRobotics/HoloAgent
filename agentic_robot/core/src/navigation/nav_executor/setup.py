@@ -13,8 +13,6 @@ setup(
     ],
     install_requires=['setuptools'],
     zip_safe=True,
-    maintainer='mengxinrui',
-    maintainer_email='390271476@qq.com',
     description='Nav2 central dispatcher: subscribes to multi-source goals and calls BasicNavigator.goToPose',
     license='TODO: License declaration',
     tests_require=['pytest'],

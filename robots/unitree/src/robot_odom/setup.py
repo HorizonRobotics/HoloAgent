@@ -19,8 +19,6 @@ setup(
     ],
     install_requires=['setuptools'],
     zip_safe=True,
-    maintainer='unitree',
-    maintainer_email='siyu.zhou@horizon.cc',
     description='ROS 2 node for publishing Unitree robot IMU and odometry messages',
     license='Apache License 2.0',
     tests_require=['pytest'],

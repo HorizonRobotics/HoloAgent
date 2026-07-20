@@ -9,7 +9,6 @@
     Endpoint mapping is driven by bridge_config.yaml — no hardcoded commands.
   </description>
 
-  <maintainer email="yu.zhao@horizon.auto">yu.zhao</maintainer>
   <license>Apache License 2.0</license>
 
   <buildtool_depend>ament_python</buildtool_depend>

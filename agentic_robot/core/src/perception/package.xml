@@ -5,7 +5,6 @@
   <version>0.1.0</version>
   <description>ROS 2 Python node for open-vocabulary 3D detection using YOLO-E, ZED camera and Redis bridge</description>
   
-  <maintainer email="yu.zhao@horizon.auto">yu.zhao</maintainer>
   <license>Apache License 2.0</license>
   
   <buildtool_depend>ament_python</buildtool_depend>

@@ -3,9 +3,7 @@
 <package format="3">
   <name>robot_odom</name>
   <version>0.1.0</version>
-  <description>ROS 2 node for publishing Unitree robot IMU and odometry messages</description>
-
-  <maintainer email="yu.zhao@horizon.auto">yu.zhao</maintainer>
+  <description>ROS 2 node for Unitree robot ArmCtl</description>
   <license>Apache License 2.0</license>
 
   <buildtool_depend>ament_python</buildtool_depend>
