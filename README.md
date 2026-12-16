@@ -10,8 +10,16 @@
 
 HoloAgent is a unified embodied-agent framework for general-purpose robots, integrating closed-loop execution, 3D spatial memory, and robot skills for real-world tasks.
 
+## HoloAgent-1
+
+HoloAgent-1 unifies navigation, manipulation, and heterogeneous multi-robot coordination in a Robot-Use Agent (RUA) framework for simulation and real-world deployment.
+
+[Overview](docs/holoagent-1/README.md) · [Project Page](https://horizonrobotics.github.io/robot_lab/holoagent_1/) · [Technical Report (PDF)](docs/holoagent-1/HoloAgent-1-Technical-Report.pdf)
+
+The setup and deployment instructions below are for the existing HoloAgent-0 codebase. See [Release Status](#-release-status) for code availability.
+
 ## 🔥 News
-- **[2026.12 (expected)]** HoloAgent-1 is expected by the end of the year.
+- **[2026.12]** The HoloAgent-1 project page and technical report are available.
 - **[2026.06]** HoloAgent-0 is released. Code is under preparation and will be released soon.
 - **[2025.09]** FSR-VLN is released for fast-and-slow vision-language navigation.
 
@@ -24,7 +32,7 @@ It targets long-horizon navigation, object search, cross-robot coordination, mob
 - [ ] HoloAgent-1 code update
   - [ ] HoloBrain for general-purpose dexterous manipulation
   - [ ] HoloMotion for whole-body mobile manipulation
-  - [ ] Active exploration Agent-Loop
+  - [ ] HoloNav-0 for active exploration 
   - [ ] Vision-only autonomy for mapping, localization, navigation, and obstacle avoidance
 - [x] HoloAgent-0 code update
   - [x] FSR-VLN semantic mapping acceleration with OVO-Mapping replacing HOV-SG
