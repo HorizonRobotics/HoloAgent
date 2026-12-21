@@ -363,8 +363,8 @@ class HM3DSemanticEvaluator:
         acc_values = list()
         prec_values = list()
         rec_values = list()
-        for eval_idx, thresh in enumerate(
-                np.linspace(0.0, 1.0, 11, endpoint=True)):
+        thresholds = np.linspace(0.0, 1.0, 11, endpoint=True)
+        for thresh in thresholds:
             TP, TN, FP, FN = 0, 0, 0, 0
             iou_threshold = thresh
             TP = np.sum(
@@ -381,15 +381,15 @@ class HM3DSemanticEvaluator:
             prec_values.append(precision)
             rec_values.append(recall)
 
-        rec_values.sort()
-        avg_prec = np.trapz(prec_values, rec_values)
+        avg_prec = np.trapz(prec_values[::-1], rec_values[::-1])
+        iou50 = np.searchsorted(thresholds, 0.5)
 
         print("----- Room Evaluation ------")
         room_metrics = {
-            "acc@IoU=0.5": acc_values[6],
+            "acc@IoU=0.5": acc_values[iou50],
             "ap": avg_prec,
-            "prec@IoU=0.5": prec_values[6],
-            "recall@IoU=0.5": rec_values[6],
+            "prec@IoU=0.5": prec_values[iou50],
+            "recall@IoU=0.5": rec_values[iou50],
             "gt": len(gt_rooms),
             "pred": len(pred_rooms),
             "hydra_prec": hydra_precision,
