@@ -12,15 +12,15 @@ HoloAgent is a unified embodied-agent framework for general-purpose robots, inte
 
 ## HoloAgent-1
 
-HoloAgent-1 unifies navigation, manipulation, and heterogeneous multi-robot coordination in a Robot-Use Agent (RUA) framework for simulation and real-world deployment.
+HoloAgent-1 unifies navigation, manipulation, and heterogeneous multi-robot coordination in a Robot-Use Agent (RUA) framework for simulation and real-world deployment. Its Harness uses execution evidence to adapt tasks at runtime and improve the Harness offline through recursive self-improvement (RSI).
 
-[Overview](docs/holoagent-1/README.md) · [Project Page](https://horizonrobotics.github.io/robot_lab/holoagent_1/) · [Technical Report (PDF)](docs/holoagent-1/HoloAgent-1-Technical-Report.pdf)
+[Overview](docs/holoagent-1/README.md) · [Project Page](https://horizonrobotics.github.io/robot_lab/holoagent_1/) · [Technical Report (arXiv PDF)](https://arxiv.org/pdf/2612.35204)
 
-The setup and deployment instructions below are for the existing HoloAgent-0 codebase. See [Release Status](#-release-status) for code availability.
+The HoloAgent-1 code release is planned for **early January 2027** in this repository. The setup and deployment instructions below currently apply to HoloAgent-0.
 
 ## 🔥 News
-- **[2026.12]** The HoloAgent-1 project page and technical report are available.
-- **[2026.06]** HoloAgent-0 is released. Code is under preparation and will be released soon.
+- **[2026.12]** The HoloAgent-1 [project page](https://horizonrobotics.github.io/robot_lab/holoagent_1/) and [technical report](https://arxiv.org/abs/2612.35204) are now available.
+- **[2026.06]** The HoloAgent-0 technical report is available.
 - **[2025.09]** FSR-VLN is released for fast-and-slow vision-language navigation.
 
 <!-- ## 🚀 HoloAgent-0
@@ -29,11 +29,12 @@ The setup and deployment instructions below are for the existing HoloAgent-0 cod
 It targets long-horizon navigation, object search, cross-robot coordination, mobile manipulation, and runtime-feedback-driven recovery. Code will be released in this repository after it is ready. -->
 
 ## ✅ Release Status
-- [ ] HoloAgent-1 code update
-  - [ ] HoloBrain for general-purpose dexterous manipulation
-  - [ ] HoloMotion for whole-body mobile manipulation
-  - [ ] HoloNav-0 for active exploration 
-  - [ ] Vision-only autonomy for mapping, localization, navigation, and obstacle avoidance
+- [ ] **HoloAgent-1 code release** — planned for early January 2027. See the [HoloAgent-1 README](docs/holoagent-1/README.md) for details.
+  - **Framework:** A unified RUA Harness for simulation and real-world deployment adapts tasks based on execution feedback, coordinates heterogeneous robot teams, and supports offline recursive self-improvement (RSI) of the Harness.
+  - **Simulation evaluation:** Navigation on R2R-CE and HM3D-OVON; manipulation on RoboDojo.
+  - **Expanded shared tool stack:** HoloNav-0 for route following and object search; HoloBrain-0.5 for general-purpose manipulation; HoloMotion-2 for humanoid whole-body control; HWM-0 for world-model-based manipulation.
+  - **Active exploration:** HoloNav-0 explores unfamiliar environments without requiring a prebuilt map.
+  - **Vision-only tool stack:** Mapping, localization, perception, obstacle avoidance, and navigation.
 - [x] HoloAgent-0 code update
   - [x] FSR-VLN semantic mapping acceleration with OVO-Mapping replacing HOV-SG
   - [x] Chatbot speech interaction upgraded with Doubao LLM
