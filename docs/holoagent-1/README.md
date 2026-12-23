@@ -45,8 +45,8 @@ Short clips from simulation and real-world deployments.
 
 | Evaluation | Result |
 | --- | --- |
-| R2R-CE Rand100 development set | **93.00%** navigation success with HoloNav-0, versus **94.00%** for the human reference. |
-| HM3D-OVON-120 | **70.83%** object-search success at the **0.25 m** threshold with HoloNav-0. |
+| R2R-CE Rand100 development set | HoloAgent-1 + HoloNav-0 achieves **93.00%** route-following success, versus **94.00%** for the human reference. |
+| HM3D-OVON-120 | HoloAgent-1 + HoloNav-0 achieves **70.83%** object-search success at the **0.25 m** threshold. |
 | RoboDojo 210-episode manipulation subset | Adding HoloAgent-1 raises success from **25.50% to 39.50%** with mid-trained HWM-0 and from **43.50% to 53.33%** with post-trained HWM-0, compared with standalone HWM-0 at the same checkpoints. |
 
 In a real-world laundry application, HoloAgent-1 coordinates two humanoid robots, one wheeled dual-arm robot, and two fixed dual-arm stations across **15 interdependent subtasks**. The main agent uses execution feedback to schedule tasks in parallel and coordinate handoffs between robots.
@@ -61,27 +61,30 @@ In a real-world laundry application, HoloAgent-1 coordinates two humanoid robots
 
 The HoloAgent-1 code release is planned for **early January 2027** in this repository. Until then, the setup and deployment instructions in the root README apply to HoloAgent-0.
 
-## Citation
+## 📚 Publications & Citation
+
+If you find our project useful, please consider citing it:
 
 ```bibtex
 @misc{zhou2026holoagent1,
-  title         = {HoloAgent-1 Technical Report},
-  author        = {Zhou, Xiaolin and Xiao, Tingyang and Li, Pengna and Han, Jialiang and Yu, Boyang and Ni, Zhijie and Liu, Liu and Wang, Yucheng and Su, Zhizhong},
-  year          = {2026},
-  eprint        = {2612.35204},
-  archivePrefix = {arXiv},
-  url           = {https://arxiv.org/abs/2612.35204}
+      title={{HoloAgent-1} Technical Report},
+      author={Xiaolin Zhou and Tingyang Xiao and Pengna Li and Jialiang Han and Boyang Yu and Zhijie Ni and Liu Liu and Yucheng Wang and Zhizhong Su},
+      year={2026},
+      eprint={2612.35204},
+      archivePrefix={arXiv},
+      primaryClass={cs.RO},
+      url={https://arxiv.org/abs/2612.35204},
 }
 ```
 
 ```bibtex
 @misc{li2026holonav0,
-  title         = {{HoloNav-0}: Specialist Foundation Models as Tools for Generalist Navigation},
-  author        = {Pengna Li and Kangyi Wu and Yucheng Wang and Xiaolin Zhou and Kailin Lyu and Xihan Ma and Yance Fang and Zhizhong Su and Nanning Zheng},
-  year          = {2026},
-  eprint        = {2611.36834},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.RO},
-  url           = {https://arxiv.org/abs/2611.36834}
+      title={{HoloNav-0}: Specialist Foundation Models as Tools for Generalist Navigation},
+      author={Pengna Li and Kangyi Wu and Yucheng Wang and Xiaolin Zhou and Kailin Lyu and Xihan Ma and Yance Fang and Zhizhong Su and Nanning Zheng},
+      year={2026},
+      eprint={2611.36834},
+      archivePrefix={arXiv},
+      primaryClass={cs.RO},
+      url={https://arxiv.org/abs/2611.36834},
 }
 ```

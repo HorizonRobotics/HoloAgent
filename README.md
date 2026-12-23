@@ -30,11 +30,11 @@ It targets long-horizon navigation, object search, cross-robot coordination, mob
 
 ## ✅ Release Status
 - [ ] **HoloAgent-1 code release** — planned for early January 2027. See the [HoloAgent-1 README](docs/holoagent-1/README.md) for details.
-  - **Framework:** A unified RUA Harness for simulation and real-world deployment adapts tasks based on execution feedback, coordinates heterogeneous robot teams, and supports offline recursive self-improvement (RSI) of the Harness.
-  - **Simulation evaluation:** Navigation on R2R-CE and HM3D-OVON; manipulation on RoboDojo.
-  - **Expanded shared tool stack:** HoloNav-0 for route following and object search; HoloBrain-0.5 for general-purpose manipulation; HoloMotion-2 for humanoid whole-body control; HWM-0 for world-model-based manipulation.
-  - **Active exploration:** HoloNav-0 explores unfamiliar environments without requiring a prebuilt map.
-  - **Vision-only tool stack:** Mapping, localization, perception, obstacle avoidance, and navigation.
+  - [ ] **Framework:** A unified RUA Harness for simulation and real-world deployment adapts tasks based on execution feedback, coordinates heterogeneous robot teams, and supports offline recursive self-improvement (RSI) of the Harness.
+  - [ ] **Simulation evaluation:** Navigation on R2R-CE and HM3D-OVON; manipulation on RoboDojo.
+  - [ ] **Expanded shared tool stack:** HoloNav-0 for route following and object search; HoloBrain-0.5 for general-purpose manipulation; HoloMotion-2 for humanoid whole-body control; HWM-0 for world-model-based manipulation.
+  - [ ] **Active exploration:** HoloNav-0 explores unfamiliar environments without requiring a prebuilt map.
+  - [ ] **Vision-only tool stack:** Mapping, localization, perception, obstacle avoidance, and navigation.
 - [x] HoloAgent-0 code update
   - [x] FSR-VLN semantic mapping acceleration with OVO-Mapping replacing HOV-SG
   - [x] Chatbot speech interaction upgraded with Doubao LLM
